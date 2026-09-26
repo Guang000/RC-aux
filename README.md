@@ -1,10 +1,16 @@
-# Predictive but Not Plannable: RC-aux for Latent World Models
+# Predictive but Not Plannable: RC-aux for Latent World Models (NeurIPS 2026)
+
+[![arXiv](https://img.shields.io/badge/arXiv-2605.07278-b31b1b.svg)](https://arxiv.org/abs/2605.07278)
+[![Conference](https://img.shields.io/badge/NeurIPS-2026-blue.svg)](https://neurips.cc/Conferences/2026)
 
 This repository contains the code for **Reachability-Correction auxiliary objective (RC-aux)**.  RC-aux is a lightweight training and planning correction for reconstruction-free latent world models: it keeps the LeWM backbone unchanged, trains open-loop multi-horizon prediction, adds a budget-conditioned reachability head, and optionally uses that reachability signal during planning.
 
 <img src="./images/RC-aux.png" width="20%"/>
 
-Paper: [arXiv:2605.07278](https://arxiv.org/abs/2605.07278)
+## 📢 News
+
+* Sep 2026: Our paper has been accepted to NeurIPS 2026!
+* May 2026: Preprint was released with code.
 
 ## What Is Included
 
